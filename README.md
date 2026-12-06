@@ -1,18 +1,16 @@
 # Butter & Better
 
-Butter & Better is a deployed full-stack bakery e-commerce website I built for Butter & Better Bakery, a UK-based small-batch bakery owned by Sarah Zain.
+[Live website](https://www.butterandbetter.co.uk)
 
-The project is live at:
+I built and deployed a full-stack e-commerce platform for a UK-based independent bakery. The aim was to support the entire customer journey, from browsing products and paying online to order fulfilment and loyalty rewards.
 
-```text
-https://www.butterandbetter.co.uk
-```
+The project uses React and TypeScript on the frontend, AWS Amplify Gen 2 on the backend, Stripe for payments and Resend for transactional email. A separate admin area gives the bakery owner control over products and orders.
 
-The site allows customers to browse products, manage a basket, choose pickup or UK tracked delivery where eligible, check out securely through Stripe, receive order confirmation emails, and earn loyalty stamps when signed in. The bakery owner also has access to an admin dashboard for managing products and orders.
+The main engineering challenge was keeping prices, payment state, loyalty balances and fulfilment rules consistent across the application, particularly when handling asynchronous payment events.
 
 ## Project Status
 
-The project has been deployed and is now in production-ready operation.
+The application is deployed and supports live customer orders.
 
 Completed features include:
 
@@ -25,7 +23,7 @@ Completed features include:
 - Stripe webhook payment confirmation
 - Order records with payment and fulfilment status
 - Free pickup
-- UK tracked delivery at exactly GBP 2.99 for eligible baskets
+- UK tracked delivery at GBP 2.99 for eligible baskets
 - Delivery blocking when any basket item is pickup-only
 - Customer loyalty stamp system
 - Loyalty carry-over spending
